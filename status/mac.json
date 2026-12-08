@@ -202,5 +202,9 @@
   "nl:2026-12-03:final_deadline": {
     "value": "ALREADY_HANDLED",
     "at": "2026-12-02T20:31:07.379Z"
+  },
+  "--help": {
+    "value": "done",
+    "at": "2026-12-08T19:51:39.559Z"
   }
 }
