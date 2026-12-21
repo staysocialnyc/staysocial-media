@@ -1,60 +1,4 @@
 {
-  "ig:2026-10-12:deadline": {
-    "value": "approved",
-    "at": "2026-10-11T22:23:40.786Z"
-  },
-  "ig:2026-10-12:drafted": {
-    "value": "done",
-    "at": "2026-10-11T22:23:38.683Z"
-  },
-  "nl:2026-10-15:deadline": {
-    "value": "BUILD",
-    "at": "2026-10-14T15:13:25.438Z"
-  },
-  "nl:2026-10-15:final_built": {
-    "value": "done",
-    "at": "2026-10-14T16:22:11.771Z"
-  },
-  "nl:2026-10-15:final_deadline": {
-    "value": "NOT_SENT",
-    "at": "2026-10-14T19:31:08.295Z"
-  },
-  "nl:2026-10-19:deadline": {
-    "value": "BUILD",
-    "at": "2026-10-19T00:06:59.680Z"
-  },
-  "nl:2026-10-19:final_built": {
-    "value": "done",
-    "at": "2026-10-19T00:08:41.624Z"
-  },
-  "nl:2026-10-22:research": {
-    "value": "done",
-    "at": "2026-10-19T14:23:11.330Z"
-  },
-  "nl:2026-10-19:final_deadline": {
-    "value": "NOT_SENT",
-    "at": "2026-10-19T19:31:06.727Z"
-  },
-  "nl:2026-10-22:final_deadline": {
-    "value": "NO_FINAL_BUILT",
-    "at": "2026-10-19T19:32:32.732Z"
-  },
-  "nl:2026-10-22:load": {
-    "value": "done",
-    "at": "2026-10-20T16:06:17.144Z"
-  },
-  "nl:2026-10-22:deadline": {
-    "value": "BUILD",
-    "at": "2026-10-21T15:05:15.490Z"
-  },
-  "nl:2026-10-22:final_built": {
-    "value": "done",
-    "at": "2026-10-21T15:11:07.021Z"
-  },
-  "nl:2026-10-22:scheduled": {
-    "value": "done",
-    "at": "2026-10-21T15:47:06.948Z"
-  },
   "ig:2026-10-26:drafted": {
     "value": "done",
     "at": "2026-10-25T21:28:47.125Z"
@@ -206,5 +150,9 @@
   "--help": {
     "value": "done",
     "at": "2026-12-08T19:51:39.559Z"
+  },
+  "ig:2026-12-21:drafted": {
+    "value": "done",
+    "at": "2026-12-21T16:11:17.754Z"
   }
 }
